@@ -2,7 +2,7 @@
 
 ## 1. News integration and selection
 
-- [x] 1.1 Implement the typed news client for `GET /news?topic=openspec`, the local Vite proxy, and the corresponding deployment documentation. Verify the request path, missing credentials on browser requests, valid and malformed envelopes, and HTTP failures with mocked responses.
+- [x] 1.1 Implement the typed news client for `GET /news?topic=openspec` and the local Vite proxy. Verify the request path, omission of browser credentials, valid and malformed envelopes, and HTTP failures with mocked responses.
 - [x] 1.2 Filter and map eligible records before sorting and taking the latest three. Verify unsorted results, equal timestamps, fewer than three results, invalid dates, blank titles, unsafe or missing links, `www.` normalization, and empty extracts in unit tests.
 
 ## 2. Home page and publication cards
