@@ -36,5 +36,6 @@ rules:
   tasks:
     - Define actionable deliverables with clear verification criteria.
     - Cover implementation, testing, and validation of affected requirements.
+    - Before defining test tasks, ask the user which types of tests to implement or run for the change. Include only the agreed test scope.
     - Include tasks to update permanent documentation when required by design decisions.
     - Avoid duplicating proposal, specs, or design content.
